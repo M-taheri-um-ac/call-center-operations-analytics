@@ -6,9 +6,17 @@ This project explores a **simulated** customer-support call center dataset to me
 
 ## Dashboard
 
+
+## Interactive Dashboard
+
+The Power BI dashboard provides an overview of call center
+performance, including operational KPIs, queue performance,
+service levels, and hourly call volume.
+
 ![Call Center Operations Dashboard](dashboard/dashboard.png)
 
-> The dashboard is built in Power BI. The screenshot will display once `dashboard/dashboard.png` is uploaded to this repository.
+**Tools:** MySQL, Power BI, DAX, Power Query
+
 
 ## Dataset
 
