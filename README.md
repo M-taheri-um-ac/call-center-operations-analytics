@@ -88,9 +88,8 @@ call-center-operations-analytics/
 │   └── dashboard.png
 ├── sql/
 │   └── operations_analysis.sql
-└── data/
-    ├── calls.csv
-    └── queues.csv
+└── Data/
+    └── (calls, queues, agents, callers CSV files)
 ```
 
 
