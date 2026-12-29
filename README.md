@@ -4,7 +4,7 @@
 
 This project explores a **simulated** customer-support call center dataset to measure performance, compare service queues, and identify potential operational bottlenecks. It is a portfolio exercise, **not** an analysis of SnappPay's internal data.
 
-## Dashboard
+
 
 
 ## Interactive Dashboard
@@ -43,6 +43,7 @@ The dataset includes call statuses, timestamps, queue assignments, wait and hand
 | Abandoned calls | 105 |
 | Answer rate | 86.88% |
 | Abandonment rate | 13.13% |
+| Service level (all incoming calls) | 63.63% |
 | Average handling time (answered calls) | 217.4 sec |
 
 **Service level definition:** Percentage of *all incoming calls* answered within the corresponding queue's 30-second target; abandoned calls are included in the denominator. AHT is based on recorded `handle_seconds` for answered calls.
@@ -92,7 +93,6 @@ call-center-operations-analytics/
     └── queues.csv
 ```
 
-> The directory tree shows the intended repository layout. Add only files that you actually publish, and update this section accordingly.
 
 ## Author
 
